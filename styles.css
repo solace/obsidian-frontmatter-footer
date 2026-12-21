@@ -1,0 +1,30 @@
+.fm-footer {
+	box-sizing: border-box;
+	margin-top: 2rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid var(--background-modifier-border);
+	font-size: var(--font-small);
+	color: var(--text-muted);
+}
+
+.fm-footer-item + .fm-footer-item {
+	margin-top: 0.25rem;
+}
+
+.fm-footer-label {
+	font-weight: var(--font-semibold);
+}
+
+/* In Live Preview notes that have a footer, move the bottom scroll space
+   from .cm-content (above .fm-footer) to .cm-sizer (below .fm-footer) */
+.markdown-source-view.mod-cm6 .cm-sizer:has(> .fm-footer) > .cm-contentContainer {
+	flex: 0 0 auto;
+}
+
+.markdown-source-view.mod-cm6 .cm-sizer:has(> .fm-footer) > .cm-contentContainer > .cm-content {
+	padding-bottom: 0 !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-sizer:has(> .fm-footer) {
+	padding-bottom: max(35vh, 6rem);
+}

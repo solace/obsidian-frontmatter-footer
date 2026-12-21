@@ -1,0 +1,10 @@
+{
+	"id": "frontmatter-footer",
+	"name": "Frontmatter Footer",
+	"version": "1.0.0",
+	"minAppVersion": "1.15.0",
+	"description": "Renders selected YAML frontmatter properties at the bottom of notes.",
+	"author": "solace",
+	"authorUrl": "https://github.com/solace",
+	"isDesktopOnly": false
+}
